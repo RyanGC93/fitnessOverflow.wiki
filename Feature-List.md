@@ -19,16 +19,21 @@ Hosted on a live link that never sleeps
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in (creating chirps & likes)
-3. Chirps
-Logged in users can create chirps
-Users can view a list chirps on the homepage
-Logged in users can edit existing chirps
-4. Likes
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile
-Users have a public profile of their own chirps
-6. Production README
+3. Ask Questions
+Logged in users can create questions
+Users can view a list of questions they asked
+Logged in users can edit existing questions
+4. Answer Questions
+Logged in users can answer existing questions
+Logged in users can edit existing answers
+Users can view a list of their answers
+5. Upvote/Downvote
+Logged in users can upvote/downvote answers
+The rating is displayed for each answer
+6. Search Questions
+Users can search for questions
+
+7. Production README
 Brief explanation of what the app is and does
 How to start development environment
 Technologies used
@@ -37,5 +42,9 @@ Link to Wiki docs
 Discussion of two features that show off the team's technical abilities
 Discussion of both challenges faced and the way the team solved them
 Code snippets to highlight the best code
-7. Bonus - Search Users
-Users can search for other users through text to see that user's profile
+8. Bonus - Question Categories
+Questions can be labeled with categories
+Categories can be searched for
+9. Bonus - Comment on questions/answers
+Users can comment on existing questions/answers
+Users can view all of their comments
