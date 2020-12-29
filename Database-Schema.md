@@ -1,12 +1,6 @@
 Database Schema
 ===============
 
-[Jump to bottom](#wiki-pages-box)
-
-ssoonmi edited this page on Oct 23 · [4 revisions](/appacademy-starters/express-project-planning-example/wiki/Database-Schema/_history)
-
-Schema for PostgresQL using Sequelize ORM
-
 [](#users)`Users`
 -----------------
 
