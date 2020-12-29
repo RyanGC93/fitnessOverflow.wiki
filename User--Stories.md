@@ -152,33 +152,4 @@ As a **logged-in user**, I want to **be able to see all the chirps for a single 
 
 ...Questions and Acceptance Criteria
 
-### Pages 6
 
-*   **[Home](/appacademy-starters/express-project-planning-example/wiki)**
-*   **[API Documentation](/appacademy-starters/express-project-planning-example/wiki/API-Documentation)**
-*   **[Database Schema](/appacademy-starters/express-project-planning-example/wiki/Database-Schema)**
-*   **[Frontend Routes](/appacademy-starters/express-project-planning-example/wiki/Frontend-Routes)**
-*   **[MVP Feature List](/appacademy-starters/express-project-planning-example/wiki/MVP-Feature-List)**
-*   **[User Stories](/appacademy-starters/express-project-planning-example/wiki/User-Stories)**
-
-##### Clone this wiki locally
-
-*   © 2020 GitHub, Inc.
-*   [Terms](https://github.com/site/terms)
-*   [Privacy](https://github.com/site/privacy)
-*   [Security](https://github.com/security)
-*   [Status](https://githubstatus.com/)
-*   [Help](https://docs.github.com)
-
-[](https://github.com)
-
-*   [Contact GitHub](https://github.com/contact)
-*   [Pricing](https://github.com/pricing)
-*   [API](https://docs.github.com)
-*   [Training](https://services.github.com)
-*   [Blog](https://github.blog)
-*   [About](https://github.com/about)
-
-You can’t perform that action at this time.
-
-You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session.
