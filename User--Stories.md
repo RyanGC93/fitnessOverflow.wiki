@@ -51,7 +51,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 [](#signup)Signup
 -----------------
 
-As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access Bluebird**.
+As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access Fitness Overflow**.
 
 ### [](#questions-1)Questions
 
