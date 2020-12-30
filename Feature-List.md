@@ -13,17 +13,17 @@
 
 Minimum Viable Product Feature List
 
-1. Hosting on Heroku
+###1. Hosting on Heroku
   * Hosted on a live link that never sleeps
-2. New account creation, login, and guest/demo login
+###2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating questions/answers)
-3. Ask Questions
-Logged in users can create questions
-Users can view a list of questions they asked
-Logged in users can edit existing questions
-4. Answer Questions
+###3. Ask Questions
+*Logged in users can create questions
+*Users can view a list of questions they asked
+*Logged in users can edit existing questions
+###4. Answer Questions
 Logged in users can answer existing questions
 Logged in users can edit existing answers
 Users can view a list of their answers
