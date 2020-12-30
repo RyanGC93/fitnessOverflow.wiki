@@ -62,8 +62,8 @@ Database Schema
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `userId` | integer | not null, indexed, foreign key |
-| `questionId` | integer | not null, indexed, foreign key |
-| `answerId` | integer | not null, indexed, foreign key |
+| `questionId` | integer | indexed, foreign key |
+| `answerId` | integer | indexed, foreign key |
 | `voteType` | string | not null, |
 | `createdAt` | datetime | not null |
 | `updatedAt` | datetime | not null |
@@ -71,7 +71,6 @@ Database Schema
 *   `userId` references `Users` table
 *   `questionId` references `Question` table
 *   `answerId` references `Answer` table
-*   unique index on `[chirpId, userId]`
 *   Sequelize `belongsTo` `Users` association
 *   Sequelize `belongsTo` `Question` association
 
@@ -82,8 +81,8 @@ Database Schema
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `userId` | integer | not null, indexed, foreign key |
-| `questionId` | integer | not null, indexed, foreign key |
-| `answerId` | integer | not null, indexed, foreign key |
+| `questionId` | integer | indexed, foreign key |
+| `answerId` | integer | indexed, foreign key |
 | `body` | text | not null, |
 | `createdAt` | datetime | not null |
 | `updatedAt` | datetime | not null |
@@ -91,7 +90,6 @@ Database Schema
 *   `userId` references `Users` table
 *   `questionId` references `Question` table
 *   `answerId` references `Answer` table
-*   unique index on `[chirpId, userId]`
 *   Sequelize `belongsTo` `Users` association
 *   Sequelize `belongsTo` `Question` association
 
