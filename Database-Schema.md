@@ -94,5 +94,5 @@ Database Schema
 *   Sequelize `belongsTo` `Question` association
 
 ## Schema Diagram
-![Fitness OverFlow](https://i.imgur.com/8rjSkw0.png)
+![Fitness OverFlow](https://imgur.com/a/otoECW9)
 - [Link to Schema Diagram](https://dbdiagram.io/d/5febf10180d742080a348fd4)
