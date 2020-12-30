@@ -1,23 +1,15 @@
-API Documentation
-=================
-
-[Jump to bottom](#wiki-pages-box)
-
-Soon-Mi Sugihara edited this page on Oct 18 · [5 revisions](/appacademy-starters/express-project-planning-example/wiki/API-Documentation/_history)
-
-The Bluebird API is organized around REST. Our API has predictable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
+The fitnessOverflow API is organized around REST. Our API has predictable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
 
 API routes are not user-facing and should only be used by developers.
 
 Resources:
 
-*   [Users](#users)
-*   [Chirps](#chirps)
-*   [Likes](#likes)
+*   [Answers](#answers)
+*   [Questions](#questions)
 
 * * *
 
-[](#users)Users
+[](#answers)Answers
 ---------------
 
 Endpoints for the `Users` resource:
@@ -308,19 +300,17 @@ Returns the chirp unliked as a [chirp object](#chirp-object) with the `liked` ke
 
 *   © 2020 GitHub, Inc.
 
-The fitnessOverflow API is organized around REST. Our API has predictable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
-
-API routes are not user-facing and should only be used by developers.
 
 
 ### Search Questions
 * Search Questions - GET /api/search
 
 
+
 ### Upvote/Downvote Answer
 
-* Vote Answer - POST /api/answer/:d/vote
-* Vote Answer Remove - DELETE /api/answer/:d/vote
+* Vote Answer - POST /api/answer/:id/vote
+* Vote Answer Remove - DELETE /api/answer/:id/vote
 
-* Vote Question- POST /api/question/:d/vote
-* Vote Question Remove - DELETE /api/question/:d/vote
+* Vote Question- POST /api/question/:id/vote
+* Vote Question Remove - DELETE /api/question/:id/vote
