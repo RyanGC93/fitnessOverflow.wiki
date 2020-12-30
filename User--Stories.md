@@ -177,14 +177,16 @@ Only admins/the user who created a post should be able to delete it
 [](#like-a-question)Upvote/Downvote a question/answer
 -----------------------------
 
-As a **logged-in user**, I want to **be able to like a question**, so that I can **convey my appreciation for a question to all other users**.
+As a **logged-in user**, I want to **be able to upvote/downvote a question**, so that I can **convey my opinions on a question to all other users**.
 
 Questions
 Who should be able to upvote/downvote questions/answers?
+Should it require a page refresh?
 
 
 Acceptance Criteria
 Any logged in user can upvote/downvote an answer
+Should not require a page refresh, use AJAX
 
 
 [](#see-number-of-likes-for-a-question)See number of likes for a question
