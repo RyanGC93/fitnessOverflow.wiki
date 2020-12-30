@@ -36,6 +36,25 @@ Database Schema
 *   Sequelize `hasMany` `Votes` association
 *   Sequelize `belongsToMany` `Users` through `Votes` as `LikedUsers` association
 
+[](#Answer)`Answer`
+-------------------
+
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `body` | string | not null |
+| `questionId` | integer | not null , foreign key  |
+| `authorId` | integer | not null, indexed, foreign key |
+| `createdAt` | datetime | not null |
+| `updatedAt` | datetime | not null |
+
+*   `authorId` references `Users` table
+*   `questionId` references `Questions` table
+*   index on `authorId`
+*   Sequelize `belongsTo` `Users` association
+*   Sequelize `hasMany` `Votes` association
+*   Sequelize `belongsToMany` `Users` through `Votes` as `LikedUsers` association
+
 [](#Votes)`Votes`
 -----------------
 
@@ -43,12 +62,15 @@ Database Schema
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `userId` | integer | not null, indexed, foreign key |
-| `chirpId` | integer | not null, indexed, foreign key |
+| `questionId` | integer | not null, indexed, foreign key |
+| `answerId` | integer | not null, indexed, foreign key |
+| `voteType` | string | not null, |
 | `createdAt` | datetime | not null |
 | `updatedAt` | datetime | not null |
 
 *   `userId` references `Users` table
-*   `chirpId` references `Question` table
+*   `questionId` references `Question` table
+*   `answerId` references `Answer` table
 *   unique index on `[chirpId, userId]`
 *   Sequelize `belongsTo` `Users` association
 *   Sequelize `belongsTo` `Question` association
