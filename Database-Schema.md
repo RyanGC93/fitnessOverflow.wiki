@@ -15,11 +15,11 @@ Database Schema
 
 *   unique index on `username`
 *   unique index on `email`
-*   Sequelize `hasMany` `Chirps` association
-*   Sequelize `hasMany` `Likes` association
-*   Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
+*   Sequelize `hasMany` `Question` association
+*   Sequelize `hasMany` `Votes` association
+*   Sequelize `belongsToMany` `Question` through `Votes` as `LikedQuestion` association
 
-[](#chirps)`Chirps`
+[](#Question)`Question`
 -------------------
 
 | column name | data type | details |
@@ -33,10 +33,10 @@ Database Schema
 *   `authorId` references `Users` table
 *   index on `authorId`
 *   Sequelize `belongsTo` `Users` association
-*   Sequelize `hasMany` `Likes` association
-*   Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
+*   Sequelize `hasMany` `Votes` association
+*   Sequelize `belongsToMany` `Users` through `Votes` as `LikedUsers` association
 
-[](#likes)`Likes`
+[](#Votes)`Votes`
 -----------------
 
 | column name | data type | details |
@@ -48,10 +48,27 @@ Database Schema
 | `updatedAt` | datetime | not null |
 
 *   `userId` references `Users` table
-*   `chirpId` references `Chirps` table
+*   `chirpId` references `Question` table
 *   unique index on `[chirpId, userId]`
 *   Sequelize `belongsTo` `Users` association
-*   Sequelize `belongsTo` `Chirps` association
+*   Sequelize `belongsTo` `Question` association
+
+[](#Comments)`Comments`
+-----------------
+
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `userId` | integer | not null, indexed, foreign key |
+| `chirpId` | integer | not null, indexed, foreign key |
+| `createdAt` | datetime | not null |
+| `updatedAt` | datetime | not null |
+
+*   `userId` references `Users` table
+*   `chirpId` references `Question` table
+*   unique index on `[chirpId, userId]`
+*   Sequelize `belongsTo` `Users` association
+*   Sequelize `belongsTo` `Question` association
 
 > unique index on `[chirpId, userId]` will only not allow a chirp to be liked by the same user more than once.
 
