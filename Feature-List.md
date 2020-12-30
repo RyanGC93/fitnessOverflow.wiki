@@ -24,27 +24,27 @@ Minimum Viable Product Feature List
 * Users can view a list of questions they asked
 * Logged in users can edit existing questions
 ### 4. Answer Questions
-Logged in users can answer existing questions
-Logged in users can edit existing answers
-Users can view a list of their answers
-5. Upvote/Downvote
-Logged in users can upvote/downvote answers
-The rating is displayed for each answer
-6. Search Questions
-Users can search for questions
+* Logged in users can answer existing questions
+* Logged in users can edit existing answers
+* Users can view a list of their answers
+### 5. Upvote/Downvote
+* Logged in users can upvote/downvote answers
+* The rating is displayed for each answer
+### 6. Search Questions
+* Users can search for questions
 
-7. Production README
-Brief explanation of what the app is and does
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Discussion of two features that show off the team's technical abilities
-Discussion of both challenges faced and the way the team solved them
-Code snippets to highlight the best code
-8. Bonus - Question Categories
-Questions can be labeled with categories
-Categories can be searched for
-9. Bonus - Comment on questions/answers
-Users can comment on existing questions/answers
-Users can view all of their comments
+### 7. Production README
+* Brief explanation of what the app is and does
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+### 8. Bonus - Question Categories
+* Questions can be labeled with categories
+* Categories can be searched for
+### 9. Bonus - Comment on questions/answers
+* Users can comment on existing questions/answers
+* Users can view all of their comments
