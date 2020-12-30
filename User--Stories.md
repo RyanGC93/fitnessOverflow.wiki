@@ -76,6 +76,15 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 As a **first-time user who just wants to demo Fitness Overflow**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access Fitness Overflow without having to go through the trouble of creating a new account**.
 
+Questions
+How do I make sign in as a demo user?
+What can I do as a demo user?
+
+
+
+Acceptance Criteria
+A demo user should be makeable with a single click.
+A demo user should be able to have full access to general user tools.
 
 
 [](#logout)Logout
@@ -182,27 +191,43 @@ As a **logged-in user**, I want to **be able to upvote/downvote a question**, so
 Questions
 Who should be able to upvote/downvote questions/answers?
 Should it require a page refresh?
+How many times should a user be able to upvote/downvote a post?
 
 
 Acceptance Criteria
 Any logged in user can upvote/downvote an answer
 Should not require a page refresh, use AJAX
+Each user can change their vote, but can only have 1 vote on each post
 
 
-[](#see-number-of-likes-for-a-question)See number of likes for a question
+[](#see-number-of-likes-for-a-question)See number of likes for a question/answer
 -------------------------------------------------------------------
 
-As a **logged-in user**, I want to **be able to see the number of likes for a single chirp**, so that I can **see how many other users liked this chirp**.
+As a **logged-in user**, I want to **be able to see the number of likes for a single question/answer**, so that I can **see how many other users liked this question/answer**.
 
-...Questions and Acceptance Criteria
+Questions
+Where should the rating of a question/answer be displayed?
 
-[](#user-profile-page)User Profile Page
+
+Acceptance Criteria
+Next to the question/answer
+
+
+[](#answer-questions)Answer Questions
 ---------------------------------------
 
-As a **logged-in user**, I want to **be able to see all the questions that I created**, so that I can **browse through all my thoughts I shared with the other users on Bluebird**.
+As a **logged-in user**, I want to **be able to answer existing questions**, so that I can **help others understand their issues**.
 
-As a **logged-in user**, I want to **be able to see all the questions for a single user other than myself**, so that I can **browse through all the thoughts for the user that I'm interested in knowing more about at the moment**.
+Questions
+How do I answer a question?
+What questions can I answer?
+What kind of values does the answer take?
 
-...Questions and Acceptance Criteria
+
+Acceptance Criteria
+A form included on each questions should allow you to answer it 
+Any logged in user can answer a question from any other user
+Answer is a text input, that is required
+
 
 
