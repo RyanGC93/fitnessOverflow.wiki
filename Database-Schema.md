@@ -94,3 +94,6 @@ Database Schema
 *   unique index on `[chirpId, userId]`
 *   Sequelize `belongsTo` `Users` association
 *   Sequelize `belongsTo` `Question` association
+
+## Schema Diagram
+![Fitness OverFlow](https://dbdiagram.io/d/5febf10180d742080a348fd4)
