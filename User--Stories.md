@@ -76,28 +76,71 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 As a **first-time user who just wants to demo Fitness Overflow**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access Fitness Overflow without having to go through the trouble of creating a new account**.
 
-...Questions and Acceptance Criteria
+
 
 [](#logout)Logout
 -----------------
 
 As a **logged-in user**, I want to **logout via a button on the navigation bar**, so that I can **hide my account information to the rest of the users on this device**.
 
-...Questions and Acceptance Criteria
+Questions
+What routes should we use for logout?
+Where should the user be redirected for logout?
+When we will show a logout button?
+
+Acceptance Criteria
+1. Given I'm a logged in user and
+   when I'm /logout route
+   then authentication on the server will be revoked and I will be redirected to /
+2. Given I'm a logged in user on any page
+   when I click the account tab
+   then there will be a logout button that redirects to the /logout route
 
 [](#see-all-the-questions)See all the Questions
 -----------------------------------------
 
-As a **logged-in user**, I want to **see all the questions that users have made in Bluebird as a list on the homepage**, so that I can **see what are on other users' minds**.
+As a **logged-in user**, I want to **see all the questions that users have made in Fitness Overflow as a list on the homepage**, so that I can **see what are on other users' minds**.
 
-...Questions and Acceptance Criteria
+Questions
+How should questions be ordered?
+What route should show all the questions?
+
+
+Acceptance Criteria
+Questions should be sorted by total rating
+Should display all questions on the '/'
+
+
+[](#see-all-the-questions)Search for Questions
+-----------------------------------------
+As a logged in user, I want to be able to search questions by keyword, so that I can see all questions that fulfill my search.
+
+Questions
+What route is used to display matching questions?
+How should the questions be queried?
+What order should the matching questions be displayed in?
+
+
+Acceptance Criteria
+Should use the /search route
+Should query the database using regex
+Display highest rated posts first
+
 
 [](#create-a-question)Create a question
 ---------------------------------
 
-As a **logged-in user**, I want to **create a question via a form at the top of the homepage**, so that I can **tell others my current thoughts**.
+As a **logged-in user**, I want to **create a question via a form at the top of the homepage(?)**, so that I can **ask questions to other users**.
 
-...Questions and Acceptance Criteria
+What route should be used to create a question?
+Should the page be redirected after creating a question?
+Should we confirm that questions have content filled in?
+
+
+Acceptance Criteria
+Should use the /question route
+Yes, redirect to the page to the created question (using the id of the question for a route)
+Yes, all content should be required to be filled in. 
 
 [](#edit-a-question)Edit a Question
 -----------------------------
@@ -106,28 +149,43 @@ As a **logged-in user**, I want to **be able to edit my own question that I crea
 
 As a **logged-in user**, I want to **see if questions that other users made have been edited**, so that I can **see if there was a difference in their original question**.
 
-...Questions and Acceptance Criteria
+Questions
+How should it be displayed that a comment has been edited?
+What route should be used to edit a post?
+Who should be allowed edit posts?
+
+
+Acceptance Criteria
+Add an edited tag to questions if they don't have one already
+The route of the post with /edit at the end
+Only the admins/user who created the post
 
 [](#delete-a-question)Delete a question
 ---------------------------------
 
-As a **logged-in user**, I want to **be able to delete my own question**, so that I can **retract my thoughts from the rest of the users so none of the users in Bluebird can see it anymore, including myself**.
+As a **logged-in user**, I want to **be able to delete my own question**, so that I can **retract my thoughts from the rest of the users so none of the users in Fitness Overflow can see it anymore, including myself**.
 
-...Questions and Acceptance Criteria
+Questions
+What route should be used to delete a post?
+Who should be allowed to deleted a post?
 
-[](#like-a-question)Like a question
+
+Acceptance Criteria
+The post's route with /delete at the end
+Only admins/the user who created a post should be able to delete it
+
+[](#like-a-question)Upvote/Downvote a question/answer
 -----------------------------
 
 As a **logged-in user**, I want to **be able to like a question**, so that I can **convey my appreciation for a question to all other users**.
 
-...Questions and Acceptance Criteria
+Questions
+Who should be able to upvote/downvote questions/answers?
 
-[](#unlike-a-question)Unlike a question
----------------------------------
 
-As a **logged-in user**, I want to **be able to unlike a question**, so that I can **retract my appreciation for a question to all the other users**.
+Acceptance Criteria
+Any logged in user can upvote/downvote an answer
 
-...Questions and Acceptance Criteria
 
 [](#see-number-of-likes-for-a-question)See number of likes for a question
 -------------------------------------------------------------------
