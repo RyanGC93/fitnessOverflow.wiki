@@ -35,3 +35,7 @@ Minimum Viable Product Feature List
 ### 9. Bonus - Comment on questions/answers
 * Users can comment on existing questions/answers
 * Users can view all of their comments
+
+
+
+Deleting a post
