@@ -69,7 +69,6 @@ Database Schema
 
 *   `userId` references `Users` table
 *   `questionId` references `Question` table
-*   `answerId` references `Answer` table
 *   Sequelize `belongsTo` `Users` association
 *   Sequelize `belongsTo` `Question` association
 
