@@ -130,7 +130,7 @@ Searches for questions that include a specific key word
 
 #### [](#returns-1)Returns
 
-Returns an object containing all [question](#question) that match the search if successful, and returns an error otherwise.
+Returns an object containing all [questions](#question) that match the search if successful, and returns an error otherwise.
 
 * * *
 
