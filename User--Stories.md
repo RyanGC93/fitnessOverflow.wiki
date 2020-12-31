@@ -1,5 +1,4 @@
 
-
 [](#login)Login
 ---------------
 
@@ -50,12 +49,17 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 ### [](#questions-1)Questions
 
 *   Will the user enter a username and an email address to signup?
+    *   yes, a username, email, and password is required for signup
 *   Will we confirm their password during signup?
+    *    yes, the password will be compared with the 'confirm password' field
 *   What routes should we use for signup?
+    *   The /signup route wil be used for signup
 *   Where should the user be redirected after signup?
-*   Will we allow OAuth authentication via a third party?
+    *   The user will be redirected to the homepage page after signup
 *   What happens if the user with the username or email already exists?
+    *   If the user already exists, we will throw an error saying to log in
 *   What happens if the user enters the wrong password confirmation?
+    *   If the user enters a wrong password confirmation we will throw and error and say 'try again'
 
 ### [](#acceptance-criteria-1)Acceptance Criteria
 
@@ -233,15 +237,21 @@ As a **logged-in user**, I want to **be able to delete my own question**, so tha
 As a **logged-in user**, I want to **be able to upvote/downvote an answer**, so that I can **convey my opinions on a answer to all other users**.
 
 ### [](#questions)Questions
-*   Who should be able to upvote/downvote questions/answers?
+*   Who should be able to upvote/downvote answers?
+    *   Any logged in user can upvote/downvote an answer
 *   Should it require a page refresh?
+    *   Should not require a page refresh, use AJAX
 *   How many times should a user be able to upvote/downvote a post?
-
+    *   Each user can change their vote, but can only have 1 vote on each post
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   Any logged in user can upvote/downvote an answer
-*   Should not require a page refresh, use AJAX
-*   Each user can change their vote, but can only have 1 vote on each post
+1.  **Given** that I'm a logged in user on a questions page
+    *   **When** I click the 'upvote'/'downvote' button at the bottom of the question
+    *   **Then** an upvote/downvote will appear
+1.  **Given** that I have already made an upvote/downvote and would like to change it
+    *   **When** I click the 'upvote'/'downvote' button at the bottom of the question
+    *   **Then** the my vote will change to match my new click
+
 
 
 [](#see-number-of-likes-for-a-question)See number of likes for a question/answer
@@ -251,10 +261,12 @@ As a **logged-in user**, I want to **be able to see the number of likes for a si
 
 ### [](#questions)Questions
 *   Where should the rating of a question/answer be displayed?
-
+    *   Next to the question/answer
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   Next to the question/answer
+1.  **Given** that I'm a logged in user on a questions page
+    *   **When** I look at the question
+    *   **Then** an unvote/downvote icon will appear at the bottom
 
 
 [](#answer-questions)Answer Questions
@@ -264,7 +276,7 @@ As a **logged-in user**, I want to **be able to answer existing questions**, so 
 
 ### [](#questions)Questions
 *   How do I answer a question?
-    *   The user will be sent
+    *   There will be a required textarea under the question that you can fill in
 *   What questions can I answer?
     *   Any logged in user can answer any question from another user
 *   What kind of values does the answer take?
@@ -272,6 +284,9 @@ As a **logged-in user**, I want to **be able to answer existing questions**, so 
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   A form included on each questions should allow you to answer it
-
-*   Answer is a text input, that is required
+1.  **Given** that I'm a logged in user on a questions page
+    *   **When** I fill in the textarea labeled 'answer' and click 'submit'
+    *   **Then** the answer will be added to an unordered list under the question
+2.  **Given** That I have submitted a new answer
+    *   **When** I reload the page
+    *   **Then** the answers will appear under the question sorted by most the upvotes
