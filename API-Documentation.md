@@ -116,6 +116,24 @@ Returns a [question](#question) if successful with the `voted` key set to null, 
 
 * * *
 
+### [](#search)Search
+
+Searches for questions that include a specific key word
+
+#### [](#post-apisession)`DELETE /api/question/search
+
+#### [](#body-parameters)Body Parameters
+
+| Parameter | Type | Description | Notes |
+| --- | --- | --- | --- |
+| `keyword` | `string` | Keyword to search for | required |
+
+#### [](#returns-1)Returns
+
+Returns an object containing all [question](#question) that match the search if successful, and returns an error otherwise.
+
+* * *
+
 
 
 
