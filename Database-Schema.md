@@ -16,6 +16,7 @@ Database Schema
 *   unique index on `username`
 *   unique index on `email`
 *   Sequelize `hasMany` `Question` association
+*   Sequelize `hasMany` `Answer` association
 *   Sequelize `hasMany` `Votes` association
 *   Sequelize `belongsToMany` `Question` through `Votes` as `LikedQuestion` association
 
@@ -70,7 +71,7 @@ Database Schema
 *   `userId` references `Users` table
 *   `answerId` references `Answer` table
 *   Sequelize `belongsTo` `Users` association
-*   Sequelize `belongsTo` `Question` association
+*   Sequelize `belongsTo` `Answer` association
 
 
 ## Schema Diagram
