@@ -79,13 +79,16 @@ As a **first-time user who just wants to demo Fitness Overflow**, I want to **be
 
 ### [](#questions)Questions
 *   How do I make sign in as a demo user?
+    *   A demo user should be makeable with a single click.
 *   What can I do as a demo user?
-
+    *   A demo user should be able to have full access to general user tools.
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   A demo user should be makeable with a single click.
-*   A demo user should be able to have full access to general user tools.
+1.  **Given** that I want to login without signing up to fitnessOverflow with an account
+    *   **When** I click the 'demo user' button on the login page
+    *   **Then** I will be given full access to fitnessOverflow
+
 
 
 [](#logout)Logout
@@ -95,62 +98,84 @@ As a **logged-in user**, I want to **logout via a button on the navigation bar**
 
 ### [](#questions)Questions
 *   What routes should we use for logout?
+    *   The 'users/logout' route will be used to logout
 *   Where should the user be redirected for logout?
-*   When we will show a logout button?
+    *   The user will be redirected to the '/' route when logging out
+*   Where will the logout button be shown?
+    *   The logout button will be shown in the top right-hand corner of every page
 
 ### [](#acceptance-criteria)Acceptance Criteria
-1. Given I'm a logged in user and
-   when I'm /logout route
-   then authentication on the server will be revoked and I will be redirected to /
-2. Given I'm a logged in user on any page
-   when I click the account tab
-   then there will be a logout button that redirects to the /logout route
+1.  **Given** that I'm a logged in user
+    *   **When** I click on the logout button in the top right-hand corner
+    *   **Then** the '/users/logout' route will be used
+2.  **When** 'users/logout' route is used
+    *   **Then** The users authentication will be revoked and they will be redirected to the '/' route
+
 
 [](#see-all-the-questions)See all the Questions
 -----------------------------------------
 
-As a **logged-in user**, I want to **see all the questions that users have made in Fitness Overflow as a list on the homepage**, so that I can **see what are on other users' minds**.
+As a **logged-in user**, I want to **see all the questions that users have made in Fitness Overflow as a list on the homepage**.
 
 ### [](#questions)Questions
-*   How should questions be ordered?
-*   What route should show all the questions?
-
+*   What route should show all of the questions?
+    *   The '/' route should display all the questions
+*   How should questions be ordered by default?
+    *   Questions should be ordered by newest first.
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   Questions should be sorted by total rating
-*   Should display all questions on the '/'
+1.  **Given** that I'm a logged in user
+    *   **When** I'm on the '/' route
+    *   **Then** all of the questions will be displayed on the body of the page
+2.  **Given** that I am on the '/' route
+    *   **When** there are questions to be displayed
+    *   **Then** the questions will be ordered by newest first
 
 
-[](#see-all-the-questions)Search for Questions
+[](#search-for-questions)Search for Questions
 -----------------------------------------
-As a logged in user, I want to be able to search questions by keyword, so that I can see all questions that fulfill my search.
+As a logged in user, I want to be able to search questions by keyword, so that I can see all questions that fulfill my search criteria.
 
 ### [](#questions)Questions
 *   What route is used to display matching questions?
+    *   The /search route will be used to display matching questions
 *   How should the questions be queried?
+    *   We will use regex to find matching questions
 *   What order should the matching questions be displayed in?
+    *   Matching questions will be displayed by newest first
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   Should use the /search route
-*   Should query the database using regex
-*   Display highest rated posts first
+1.  **Given** that I'm a logged in user on the '/' route
+    *   **When** I type in a keyword that matches in the search bar and click search
+    *   **Then** regex will be used to find matching questions and display them on the same page
+2.  **When** a list of questions is being displayed
+    *   **Then** the questions will be ordered by highest rating
+
 
 
 [](#create-a-question)Create a question
 ---------------------------------
 
-As a **logged-in user**, I want to **create a question via a form at the top of the homepage(?)**, so that I can **ask questions to other users**.
+As a **logged-in user**, I want to **create a question via a form, so that I can **ask questions to other users**.
 
 *   What route should be used to create a question?
+    *   We will use the '/question' route to create a question
 *   Should the page be redirected after creating a question?
+    *   Yes, redirect the page to the created question (using the id of the question)
 *   Should we confirm that questions have content filled in?
-
+    *   Yes, all content should be required to be filled in.
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   Should use the /question route
-*   Yes, redirect to the page to the created question (using the id of the question for a route)
-*   Yes, all content should be required to be filled in. 
+1.  **Given** that I'm a logged in user on the '/' route
+    *   **When** I click the 'create question' button on the top of the page
+    *   **Then** I will be redirected to the '/create-question' page and given a form to fill out
+2.  **Given** that I am on the '/create-question' page
+    *   **When** I fill in all of the form elements and click the 'create' button
+    *   **Then** The question will be created and I will be redirected to that question
+3.  **Given** that I have not completely filled out the 'create question' form
+    *   **When** click the 'create' button
+    *   **Then** an error will be thrown displaying the inputs that we left blank
 
 [](#edit-a-question)Edit a Question
 -----------------------------
@@ -160,15 +185,22 @@ As a **logged-in user**, I want to **be able to edit my own question that I crea
 As a **logged-in user**, I want to **see if questions that other users made have been edited**, so that I can **see if there was a difference in their original question**.
 
 ### [](#questions)Questions
+*   What route should be used to edit posts?
+    *   The /question/delete route
+*   Who should be allowed to edit posts?
+    *   Only the demo user/user who created the post
 *   How should it be displayed that a comment has been edited?
-*   What route should be used to edit a post?
-*   Who should be allowed edit posts?
+    * edited posts will have an 'edited' tag
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   Add an edited tag to questions if they don't have one already
-*   The route of the post with /edit at the end
-*   Only the admins/user who created the post
+1.  **Given** that I'm a logged in user on a questions page
+    *   **When** I click the 'edit' button at the bottom of the question
+    *   **Then** I will be redirected to the '/edit-question' page and given a form to fill out
+2.  **Given** that I am on the '/edit-question' page
+    *   **When** I modify the form elements and click the 'edit' button
+    *   **Then** I will be redirected to the edited question
+
 
 [](#delete-a-question)Delete a question
 ---------------------------------
@@ -177,17 +209,28 @@ As a **logged-in user**, I want to **be able to delete my own question**, so tha
 
 ### [](#questions)Questions
 *   What route should be used to delete a post?
+    *   The /question/delete route
 *   Who should be allowed to deleted a post?
-
+    *   Only the demo user/user who created the post should be able to delete it
+*   Will the user be redirected after deleting a question?
+    *   yes, the user will be redirected to the home page
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   The post's route with /delete at the end
-*   Only admins/the user who created a post should be able to delete it
+1.  **Given** that I'm a logged in user on a questions page
+    *   **When** I click the 'delete' button at the bottom of the question
+    *   **Then** a pop up will ask me to confirm the deletion
+2.  **Given** I want to delete the question
+    *   **When** I click 'yes'
+    *   **Then** The question will be deleted and I will be redirected to the homepage
+3.  **Given** I don't want to delete the question
+    *   **When** I click 'no'
+    *   **Then** The question will not be deleted and I will remain on the questions page
 
-[](#like-a-question)Upvote/Downvote a question/answer
+
+[](#like-a-answer)Upvote/Downvote an answer
 -----------------------------
 
-As a **logged-in user**, I want to **be able to upvote/downvote a question**, so that I can **convey my opinions on a question to all other users**.
+As a **logged-in user**, I want to **be able to upvote/downvote an answer**, so that I can **convey my opinions on a answer to all other users**.
 
 ### [](#questions)Questions
 *   Who should be able to upvote/downvote questions/answers?
@@ -221,11 +264,14 @@ As a **logged-in user**, I want to **be able to answer existing questions**, so 
 
 ### [](#questions)Questions
 *   How do I answer a question?
+    *   The user will be sent
 *   What questions can I answer?
+    *   Any logged in user can answer any question from another user
 *   What kind of values does the answer take?
+    *   The answer accepts a required text input
 
 
 ### [](#acceptance-criteria)Acceptance Criteria
-*   A form included on each questions should allow you to answer it 
-*   Any logged in user can answer a question from any other user
+*   A form included on each questions should allow you to answer it
+
 *   Answer is a text input, that is required
