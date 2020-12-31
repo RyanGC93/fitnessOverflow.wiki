@@ -1,4 +1,5 @@
 
+
 [](#login)Login
 ---------------
 
@@ -77,14 +78,14 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 As a **first-time user who just wants to demo Fitness Overflow**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access Fitness Overflow without having to go through the trouble of creating a new account**.
 
 ### [](#questions)Questions
-How do I make sign in as a demo user?
-What can I do as a demo user?
+*   How do I make sign in as a demo user?
+*   What can I do as a demo user?
 
 
 
-Acceptance Criteria
-A demo user should be makeable with a single click.
-A demo user should be able to have full access to general user tools.
+### [](#acceptance-criteria)Acceptance Criteria
+*   A demo user should be makeable with a single click.
+*   A demo user should be able to have full access to general user tools.
 
 
 [](#logout)Logout
@@ -92,12 +93,12 @@ A demo user should be able to have full access to general user tools.
 
 As a **logged-in user**, I want to **logout via a button on the navigation bar**, so that I can **hide my account information to the rest of the users on this device**.
 
-Questions
-What routes should we use for logout?
-Where should the user be redirected for logout?
-When we will show a logout button?
+### [](#questions)Questions
+*   What routes should we use for logout?
+*   Where should the user be redirected for logout?
+*   When we will show a logout button?
 
-Acceptance Criteria
+### [](#acceptance-criteria)Acceptance Criteria
 1. Given I'm a logged in user and
    when I'm /logout route
    then authentication on the server will be revoked and I will be redirected to /
@@ -111,13 +112,13 @@ Acceptance Criteria
 As a **logged-in user**, I want to **see all the questions that users have made in Fitness Overflow as a list on the homepage**, so that I can **see what are on other users' minds**.
 
 ### [](#questions)Questions
-How should questions be ordered?
-What route should show all the questions?
+*   How should questions be ordered?
+*   What route should show all the questions?
 
 
-Acceptance Criteria
-Questions should be sorted by total rating
-Should display all questions on the '/'
+### [](#acceptance-criteria)Acceptance Criteria
+*   Questions should be sorted by total rating
+*   Should display all questions on the '/'
 
 
 [](#see-all-the-questions)Search for Questions
@@ -125,15 +126,15 @@ Should display all questions on the '/'
 As a logged in user, I want to be able to search questions by keyword, so that I can see all questions that fulfill my search.
 
 ### [](#questions)Questions
-What route is used to display matching questions?
-How should the questions be queried?
-What order should the matching questions be displayed in?
+*   What route is used to display matching questions?
+*   How should the questions be queried?
+*   What order should the matching questions be displayed in?
 
 
-Acceptance Criteria
-Should use the /search route
-Should query the database using regex
-Display highest rated posts first
+### [](#acceptance-criteria)Acceptance Criteria
+*   Should use the /search route
+*   Should query the database using regex
+*   Display highest rated posts first
 
 
 [](#create-a-question)Create a question
@@ -141,15 +142,15 @@ Display highest rated posts first
 
 As a **logged-in user**, I want to **create a question via a form at the top of the homepage(?)**, so that I can **ask questions to other users**.
 
-What route should be used to create a question?
-Should the page be redirected after creating a question?
-Should we confirm that questions have content filled in?
+*   What route should be used to create a question?
+*   Should the page be redirected after creating a question?
+*   Should we confirm that questions have content filled in?
 
 
-Acceptance Criteria
-Should use the /question route
-Yes, redirect to the page to the created question (using the id of the question for a route)
-Yes, all content should be required to be filled in. 
+### [](#acceptance-criteria)Acceptance Criteria
+*   Should use the /question route
+*   Yes, redirect to the page to the created question (using the id of the question for a route)
+*   Yes, all content should be required to be filled in. 
 
 [](#edit-a-question)Edit a Question
 -----------------------------
@@ -159,15 +160,15 @@ As a **logged-in user**, I want to **be able to edit my own question that I crea
 As a **logged-in user**, I want to **see if questions that other users made have been edited**, so that I can **see if there was a difference in their original question**.
 
 ### [](#questions)Questions
-How should it be displayed that a comment has been edited?
-What route should be used to edit a post?
-Who should be allowed edit posts?
+*   How should it be displayed that a comment has been edited?
+*   What route should be used to edit a post?
+*   Who should be allowed edit posts?
 
 
-Acceptance Criteria
-Add an edited tag to questions if they don't have one already
-The route of the post with /edit at the end
-Only the admins/user who created the post
+### [](#acceptance-criteria)Acceptance Criteria
+*   Add an edited tag to questions if they don't have one already
+*   The route of the post with /edit at the end
+*   Only the admins/user who created the post
 
 [](#delete-a-question)Delete a question
 ---------------------------------
@@ -175,13 +176,13 @@ Only the admins/user who created the post
 As a **logged-in user**, I want to **be able to delete my own question**, so that I can **retract my thoughts from the rest of the users so none of the users in Fitness Overflow can see it anymore, including myself**.
 
 ### [](#questions)Questions
-What route should be used to delete a post?
-Who should be allowed to deleted a post?
+*   What route should be used to delete a post?
+*   Who should be allowed to deleted a post?
 
 
-Acceptance Criteria
-The post's route with /delete at the end
-Only admins/the user who created a post should be able to delete it
+### [](#acceptance-criteria)Acceptance Criteria
+*   The post's route with /delete at the end
+*   Only admins/the user who created a post should be able to delete it
 
 [](#like-a-question)Upvote/Downvote a question/answer
 -----------------------------
@@ -189,15 +190,15 @@ Only admins/the user who created a post should be able to delete it
 As a **logged-in user**, I want to **be able to upvote/downvote a question**, so that I can **convey my opinions on a question to all other users**.
 
 ### [](#questions)Questions
-Who should be able to upvote/downvote questions/answers?
-Should it require a page refresh?
-How many times should a user be able to upvote/downvote a post?
+*   Who should be able to upvote/downvote questions/answers?
+*   Should it require a page refresh?
+*   How many times should a user be able to upvote/downvote a post?
 
 
-Acceptance Criteria
-Any logged in user can upvote/downvote an answer
-Should not require a page refresh, use AJAX
-Each user can change their vote, but can only have 1 vote on each post
+### [](#acceptance-criteria)Acceptance Criteria
+*   Any logged in user can upvote/downvote an answer
+*   Should not require a page refresh, use AJAX
+*   Each user can change their vote, but can only have 1 vote on each post
 
 
 [](#see-number-of-likes-for-a-question)See number of likes for a question/answer
@@ -206,11 +207,11 @@ Each user can change their vote, but can only have 1 vote on each post
 As a **logged-in user**, I want to **be able to see the number of likes for a single question/answer**, so that I can **see how many other users liked this question/answer**.
 
 ### [](#questions)Questions
-Where should the rating of a question/answer be displayed?
+*   Where should the rating of a question/answer be displayed?
 
 
-Acceptance Criteria
-Next to the question/answer
+### [](#acceptance-criteria)Acceptance Criteria
+*   Next to the question/answer
 
 
 [](#answer-questions)Answer Questions
@@ -219,15 +220,12 @@ Next to the question/answer
 As a **logged-in user**, I want to **be able to answer existing questions**, so that I can **help others understand their issues**.
 
 ### [](#questions)Questions
-How do I answer a question?
-What questions can I answer?
-What kind of values does the answer take?
+*   How do I answer a question?
+*   What questions can I answer?
+*   What kind of values does the answer take?
 
 
-Acceptance Criteria
-A form included on each questions should allow you to answer it 
-Any logged in user can answer a question from any other user
-Answer is a text input, that is required
-
-
-
+### [](#acceptance-criteria)Acceptance Criteria
+*   A form included on each questions should allow you to answer it 
+*   Any logged in user can answer a question from any other user
+*   Answer is a text input, that is required
