@@ -10,12 +10,12 @@ Log In Page
 
 Sign Up page
 
-[](#home)`/home`
+[](#root)`/`
 ----------------
 
 Authentication required to access
 
-Navigation bar, list of chirps, chirp creation form, chirp edit form, chirp delete button, chirp like/unlike button
+Navigation bar, list of questions, question creation form, question edit form, question delete button, question vote buttons
 
 [](#questionsId)`/questions/:id`
 --------------------------
