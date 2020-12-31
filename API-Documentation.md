@@ -176,28 +176,10 @@ Returns a [question](#question) if successful with the `voted` key set to null, 
   "liked": false
 }
 
-### Pages 6
 
-*   **[Home](/appacademy-starters/express-project-planning-example/wiki)**
-*   **[API Documentation](/appacademy-starters/express-project-planning-example/wiki/API-Documentation)**
-*   **[Database Schema](/appacademy-starters/express-project-planning-example/wiki/Database-Schema)**
-*   **[Frontend Routes](/appacademy-starters/express-project-planning-example/wiki/Frontend-Routes)**
-*   **[MVP Feature List](/appacademy-starters/express-project-planning-example/wiki/MVP-Feature-List)**
-*   **[User Stories](/appacademy-starters/express-project-planning-example/wiki/User-Stories)**
 
-##### Clone this wiki locally
-
-*   © 2020 GitHub, Inc.
 
 
 
 ### Search Questions
 * Search Questions - GET /api/search
-
-
-
-### Upvote/Downvote Answer
-
-
-* Vote Question- POST /api/question/:id/vote
-* Vote Question Remove - DELETE /api/question/:id/vote
