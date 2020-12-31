@@ -62,7 +62,7 @@ Database Schema
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `userId` | integer | not null, indexed, foreign key |
-| `answerId` | integer | indexed, foreign key |
+| `questionId` | integer | indexed, foreign key |
 | `voteType` | string | not null, |
 | `createdAt` | datetime | not null |
 | `updatedAt` | datetime | not null |
