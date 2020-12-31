@@ -191,7 +191,7 @@ Returns an object containing all [questions](#question) that match the search if
     "username": "zagreus"
   },
   "rating": 24,
-  "voted": false
+  "voted": null
 }
 
 
