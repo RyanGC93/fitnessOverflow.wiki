@@ -76,7 +76,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 As a **first-time user who just wants to demo Fitness Overflow**, I want to **be able to try out the site with a demo user login via a single button click on the login and signup form**, so that I can **access Fitness Overflow without having to go through the trouble of creating a new account**.
 
-Questions
+### [](#questions)Questions
 How do I make sign in as a demo user?
 What can I do as a demo user?
 
@@ -110,7 +110,7 @@ Acceptance Criteria
 
 As a **logged-in user**, I want to **see all the questions that users have made in Fitness Overflow as a list on the homepage**, so that I can **see what are on other users' minds**.
 
-Questions
+### [](#questions)Questions
 How should questions be ordered?
 What route should show all the questions?
 
@@ -124,7 +124,7 @@ Should display all questions on the '/'
 -----------------------------------------
 As a logged in user, I want to be able to search questions by keyword, so that I can see all questions that fulfill my search.
 
-Questions
+### [](#questions)Questions
 What route is used to display matching questions?
 How should the questions be queried?
 What order should the matching questions be displayed in?
@@ -158,7 +158,7 @@ As a **logged-in user**, I want to **be able to edit my own question that I crea
 
 As a **logged-in user**, I want to **see if questions that other users made have been edited**, so that I can **see if there was a difference in their original question**.
 
-Questions
+### [](#questions)Questions
 How should it be displayed that a comment has been edited?
 What route should be used to edit a post?
 Who should be allowed edit posts?
@@ -174,7 +174,7 @@ Only the admins/user who created the post
 
 As a **logged-in user**, I want to **be able to delete my own question**, so that I can **retract my thoughts from the rest of the users so none of the users in Fitness Overflow can see it anymore, including myself**.
 
-Questions
+### [](#questions)Questions
 What route should be used to delete a post?
 Who should be allowed to deleted a post?
 
@@ -188,7 +188,7 @@ Only admins/the user who created a post should be able to delete it
 
 As a **logged-in user**, I want to **be able to upvote/downvote a question**, so that I can **convey my opinions on a question to all other users**.
 
-Questions
+### [](#questions)Questions
 Who should be able to upvote/downvote questions/answers?
 Should it require a page refresh?
 How many times should a user be able to upvote/downvote a post?
@@ -205,7 +205,7 @@ Each user can change their vote, but can only have 1 vote on each post
 
 As a **logged-in user**, I want to **be able to see the number of likes for a single question/answer**, so that I can **see how many other users liked this question/answer**.
 
-Questions
+### [](#questions)Questions
 Where should the rating of a question/answer be displayed?
 
 
@@ -218,7 +218,7 @@ Next to the question/answer
 
 As a **logged-in user**, I want to **be able to answer existing questions**, so that I can **help others understand their issues**.
 
-Questions
+### [](#questions)Questions
 How do I answer a question?
 What questions can I answer?
 What kind of values does the answer take?
