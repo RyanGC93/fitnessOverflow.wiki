@@ -178,7 +178,7 @@ Returns an object containing all [questions](#question) that match the search if
   "message": "success"
 }
 
-### [](#chirp-object)Chirp Object
+### [](#question-object)Question Object
 
 {
   "id": 41,
@@ -190,8 +190,8 @@ Returns an object containing all [questions](#question) that match the search if
     "id": 1,
     "username": "zagreus"
   },
-  "numLikes": 24,
-  "liked": false
+  "rating": 24,
+  "voted": false
 }
 
 
