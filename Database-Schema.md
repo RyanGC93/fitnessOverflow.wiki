@@ -20,7 +20,7 @@ Database Schema
 *   Sequelize `hasMany` `Votes` association
 *   Sequelize `belongsToMany` `Question` through `Votes` as `LikedQuestion` association
 
-[](#Question)`Question`
+[](#Questions)`Questions`
 -------------------
 
 | column name | data type | details |
@@ -37,7 +37,7 @@ Database Schema
 *   Sequelize `hasMany` `Votes` association
 *   Sequelize `belongsToMany` `Users` through `Votes` as `LikedUsers` association
 
-[](#Answer)`Answer`
+[](#Answers)`Answers`
 -------------------
 
 | column name | data type | details |
