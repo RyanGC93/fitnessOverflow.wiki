@@ -26,6 +26,7 @@ Database Schema
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
+| `title` | string | not null |
 | `body` | string | not null |
 | `authorId` | integer | not null, indexed, foreign key |
 | `createdAt` | datetime | not null |
