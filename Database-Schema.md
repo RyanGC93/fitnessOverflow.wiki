@@ -54,6 +54,7 @@ Database Schema
 *   `questionId` references `Questions` table
 *   index on `authorId`
 *   Sequelize `belongsTo` `Users` association
+*   Sequelize `belongsTo` `Questions` association
 *   Sequelize `hasMany` `Votes` association
 *   Sequelize `belongsToMany` `Users` through `Votes` as `LikedUsers` association
 
