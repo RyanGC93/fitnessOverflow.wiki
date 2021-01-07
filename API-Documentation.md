@@ -120,17 +120,17 @@ Returns a [question](#question) if successful with the `voted` key set to null, 
 
 Searches for questions that include a specific key word
 
-#### [](#post-apisession)`DELETE /api/question/search
+#### [](#post-apisession)`GET /api/search/?search=query
 
 #### [](#body-parameters)Body Parameters
 
 | Parameter | Type | Description | Notes |
 | --- | --- | --- | --- |
-| `keyword` | `string` | Keyword to search for | required |
+
 
 #### [](#returns-1)Returns
 
-Returns an object containing all [questions](#question) that match the search if successful, and returns an error otherwise.
+Returns an object containing all [questions](#question) that have titles that include the query.
 
 * * *
 
