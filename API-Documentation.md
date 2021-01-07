@@ -194,10 +194,13 @@ Returns an object containing all [questions](#question) that have titles that in
   "voted": null
 }
 
+Search Questions Object
+{
+  questions: [array of questions]
+}
 
 
 
 
 
-### Search Questions
-* Search Questions - GET /api/search
+
