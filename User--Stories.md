@@ -15,31 +15,31 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 *   Will we allow OAuth authentication via a third party?
     *   Not yet -- maybe in a future story
 *   What happens if the user doesn't exist yet?
-    *   Display the message `Invalid Login :( please try again.`
+    *   Display the message `Login Failed For The Password and Email`
 *   What happens if the user enters the wrong password?
-    *   Display the message `Invalid Login :( please try again.`
+    *   Display the message `Login Failed For The Password and Email`
 *   Should this story include allowing a user to reset their password?
     *   Not yet -- maybe in a future story
 *   Should logging in use session-based or use token-based authentication?
-    *   We will use token-based auth for now
+    *   We will use session-based auth
 
 ### [](#acceptance-criteria)Acceptance Criteria
 
 1.  **Given** that I'm a logged-out user and
-    *   **When** I'm on the `/login` route
+    *   **When** I'm on the `/users/login` route
     *   **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
 2.  **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-    *   **Then** at the top of the form, I will see a red message `Invalid Login :( please try again.`
+    *   **Then** at the top of the form, "I will see a Login Failed For The Password and Email"`
 3.  **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-    *   **Then** at the top of the form, I will see a red message `Invalid Login :( please try again.`
-4.  **When** I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+    *   **Then** at the top of the form, I will "Login Failed For The Password and Email"`
+4.  **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
     *   **Then** I will be redirected to the homepage at the `/` route.
 5.  **Given** that I am a logged-in user
     *   **When** I refresh the homepage at the `/` route
     *   **Then** I will still be logged in
 6.  **Given** that I am a logged-out user
     *   **When** I try to navigate to the homepage at the `/` route
-    *   **Then** I will be redirected to the `/login` route
+    *   **Then** I will be redirected to the `/users/login` route
 
 [](#signup)Signup
 -----------------
@@ -53,13 +53,13 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 *   Will we confirm their password during signup?
     *    yes, the password will be compared with the 'confirm password' field
 *   What routes should we use for signup?
-    *   The /signup route wil be used for signup
+    *   The /users/signup route will be used for signup
 *   Where should the user be redirected after signup?
-    *   The user will be redirected to the homepage page after signup
+    *   The user will be redirected to the homepage after signup
 *   What happens if the user with the username or email already exists?
-    *   If the user already exists, we will throw an error saying to log in
+    *   If the user already exists, we will throw an error saying the email address already 
 *   What happens if the user enters the wrong password confirmation?
-    *   If the user enters a wrong password confirmation we will throw and error and say 'try again'
+    *   If the user enters a wrong password confirmation we will throw an error saying 'Confirm Password does not match Password'
 
 ### [](#acceptance-criteria-1)Acceptance Criteria
 
