@@ -9,9 +9,11 @@ Minimum Viable Product Feature List
 ### 3. Ask Questions
 * Logged in users can create questions
 * Logged in users can edit existing questions
+* Logged in users can delete existing questions
 ### 4. Answer Questions
 * Logged in users can answer existing questions
 * Logged in users can edit existing answers
+* Logged in users can delete existing answers
 ### 5. Upvote/Downvote
 * Logged in users can upvote/downvote answers
 * The rating is displayed for each answer
@@ -34,6 +36,3 @@ Minimum Viable Product Feature List
 * Users can comment on existing questions/answers
 * Users can view all of their comments
 
-
-
-Deleting a post
