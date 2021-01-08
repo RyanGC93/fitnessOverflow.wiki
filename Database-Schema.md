@@ -77,5 +77,5 @@ Database Schema
 
 
 ## Schema Diagram
-![https://i.imgur.com/xwGyi9J.png)
+![](https://i.imgur.com/xwGyi9J.png)
 - [Link to Schema Diagram](https://dbdiagram.io/d/5febf10180d742080a348fd4)
