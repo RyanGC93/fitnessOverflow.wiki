@@ -23,96 +23,43 @@ Endpoints for the `Answers` resource:
 
 * * *
 
-### [](#vote)Vote
+### [](#vote)Upvote
 
-Votes on an answer
+Upvotes an answer. If the user already has a vote on this answer, delete that vote and then upvote the answer.
 
-#### [](#post-apisession)`POST /api/answer/:id/vote`
+#### [](#post-apisession)`PATCH /questions/:questionId/answer/:answerId/upvote`
 
 #### [](#body-parameters)Body Parameters
 
 | Parameter | Type | Description | Notes |
 | --- | --- | --- | --- |
-| `type` | `string` | Indicates if the vote is up or down | required |
-| `userId` | `userId` | Id of the user voting | required |
 
 #### [](#returns)Returns
 
-Returns a [answer](#answer) if successful with the `voted` key set to vote type, and returns an error otherwise.
+Returns a [votesInfo](#answer) if successful with the total rating of the question, and returns an error otherwise.
 
 * * *
 
-### [](#remove-vote)Remove Vote
+### [](#remove-vote) Downvote
 
-Removes a user's vote on an answer
+Downvotes an answer. If the user already has a vote on this answer, delete that vote and then downvote the answer.
 
-#### [](#post-apisession)`DELETE /api/answer/:id/vote`
+#### [](#post-apisession)`PATCH /questions/:questionId/answer/:answerId/downvote`
 
 #### [](#body-parameters)Body Parameters
 
 | Parameter | Type | Description | Notes |
 | --- | --- | --- | --- |
-| `userId` | `userId` | Id of the user voting | required |
+
 
 #### [](#returns-1)Returns
 
-Returns a [answer](#answer) if successful with the `voted` key set to null, and returns an error otherwise.
-
-* * *
-
-
-
-
-
-
-[](#questions)Questions
----------------
-
-
-
-
-Endpoints for the `Questions` resource:
-
-*   [Vote](#vote) - `POST /api/question/:id/vote`
-*   [Remove Vote](#remove-vote) - `DELETE /api/question/:id/vote`
+Returns a [votesInfo](#answer) if successful with the total rating of the question, and returns an error otherwise.
 
 
 * * *
 
-### [](#vote)Vote
 
-Votes on an question
-
-#### [](#post-apisession)`POST /api/question/:id/vote`
-
-#### [](#body-parameters)Body Parameters
-
-| Parameter | Type | Description | Notes |
-| --- | --- | --- | --- |
-| `type` | `string` | Indicates if the vote is up or down | required |
-| `userId` | `userId` | Id of the user voting | required |
-
-#### [](#returns)Returns
-
-Returns a [question](#question) if successful with the `voted` key set to vote type, and returns an error otherwise.
-
-* * *
-
-### [](#remove-vote)Remove Vote
-
-Removes a user's vote on an question
-
-#### [](#post-apisession)`DELETE /api/question/:id/vote`
-
-#### [](#body-parameters)Body Parameters
-
-| Parameter | Type | Description | Notes |
-| --- | --- | --- | --- |
-| `userId` | `userId` | Id of the user voting | required |
-
-#### [](#returns-1)Returns
-
-Returns a [question](#question) if successful with the `voted` key set to null, and returns an error otherwise.
 
 * * *
 
@@ -135,68 +82,13 @@ Returns an object containing all [questions](#question) that have titles that in
 * * *
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[](#objects)Objects
--------------------
-
-### [](#current-user-object)Current User Object
-
+Votes Info Object
 {
-  "id": 1,
-  "username": "zagreus",
-  "email": "zagreus@bluebird.com"
-}
-
-### [](#user-object)User Object
-
-{
-  "id": 1,
-  "username": "zagreus"
-}
-
-### [](#success-message)Success Message
-
-{
-  "message": "success"
-}
-
-### [](#question-object)Question Object
-
-{
-  "id": 41,
-  "body": "Hello World!",
-  "authorId": 1,
-  "createdAt": "2020-10-18T20:26:34.256Z",
-  "updatedAt": "2020-10-18T20:26:34.256Z",
-  "Author": {
-    "id": 1,
-    "username": "zagreus"
-  },
-  "rating": 24,
-  "voted": null
-}
+  "totalVotes": 2}
 
 Search Questions Object
 {
-  questions: [array of questions]
+  questions: [questionObject1, questionObject2]
 }
 
 
