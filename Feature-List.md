@@ -8,12 +8,10 @@ Minimum Viable Product Feature List
 * Users can't use certain features without logging in (creating questions/answers)
 ### 3. Ask Questions
 * Logged in users can create questions
-* Users can view a list of questions they asked
 * Logged in users can edit existing questions
 ### 4. Answer Questions
 * Logged in users can answer existing questions
 * Logged in users can edit existing answers
-* Users can view a list of their answers
 ### 5. Upvote/Downvote
 * Logged in users can upvote/downvote answers
 * The rating is displayed for each answer
